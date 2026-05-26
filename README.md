@@ -6,13 +6,13 @@ A personal portfolio website showcasing my skills, services, and projects as a F
 
 ## 🔗 Live Demo
 
-> _Add your GitHub Pages / Netlify / Vercel link here_
+[Live Demo](https://mohamedebrahem99999.github.io/MyPortfolio/)
 
 ---
 
 ## 📸 Preview
 
-> _Add a screenshot of your portfolio here_
+![alt text](image.png)
 
 ---
 
@@ -31,7 +31,7 @@ A personal portfolio website showcasing my skills, services, and projects as a F
 ## 🛠️ Built With
 
 | Technology | Purpose |
-|---|---|
+| --- | --- |
 | HTML5 | Structure & markup |
 | TailwindCSS | Styling & responsive layout |
 | JavaScript | Form handling & DOM interaction |
@@ -42,7 +42,7 @@ A personal portfolio website showcasing my skills, services, and projects as a F
 
 ## 📁 Project Structure
 
-```
+``` plaint text
 portfolio/
 ├── index.html               # Main HTML file
 ├── output.css               # Compiled TailwindCSS output
@@ -65,6 +65,7 @@ portfolio/
 ## 🚀 Getting Started
 
 ### Option 1 — Open directly
+
 Just open `index.html` in your browser. No build step needed if you're using the precompiled `output.css`.
 
 ### Option 2 — Recompile Tailwind (if you modify classes)
@@ -84,6 +85,7 @@ npx tailwindcss -i ./input.css -o ./output.css --watch
 The contact form submits to a **Google Apps Script** endpoint that saves entries to a Google Sheet.
 
 To set it up yourself:
+
 1. Create a new Google Sheet
 2. Go to **Extensions → Apps Script** and paste your handler script
 3. Deploy as a Web App (set access to **Anyone**)
@@ -94,7 +96,7 @@ To set it up yourself:
 ## 📌 Projects Showcased
 
 | Project | Live Demo | Repo |
-|---|---|---|
+| --- | --- | --- |
 | Botol Landing Page | [Live](https://mohamedebrahem99999.github.io/Botol/) | [GitHub](https://github.com/Mohamedebrahem99999/Botol) |
 | IT Company Page | [Live](https://mohamedebrahem99999.github.io/IT-Company--Software-Company-Business-Website/) | [GitHub](https://github.com/Mohamedebrahem99999/IT-Company--Software-Company-Business-Website) |
 | Password Generator | [Live](https://mohamedebrahem99999.github.io/password-generator-page/) | [GitHub](https://github.com/Mohamedebrahem99999/password-generator-page) |
@@ -107,4 +109,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-<p align="center">Made with ❤️ by <a href="https://github.com/Mohamedebrahem99999">Mohamed Ebrahim</a></p>
+Made with ❤️ by [Mohamed Ebrahim](https://github.com/Mohamedebrahem99999)
