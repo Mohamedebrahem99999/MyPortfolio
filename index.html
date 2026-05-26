@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortfolio</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navigate w-full py-4 px-6 flex justify-between items-center bg-slate-950/90 backdrop-blur-xl z-10 relative border-b border-cyan-500/10 shadow-lg shadow-black/30">
+        <div class="logo">
+            <div><a href="#Home" class="text-white text-2xl font-black tracking-tight hover:text-cyan-300 duration-200"><span class="text-cyan-400">&lt;</span>Mohamed<span class="text-cyan-400">/&gt;</span></a></div>
+        </div>
+        <input type="checkbox" id="menu-toggle" class="peer hidden" />
+        <label for="menu-toggle" class="menu-btn text-cyan-400 text-3xl cursor-pointer sm:hidden hover:text-cyan-200 transition-colors duration-200">=</label>
+        <ul
+            class="links h-screen sm:h-auto bg-slate-950/98 backdrop-blur-xl text-slate-200 flex flex-col sm:flex-row justify-around absolute sm:static top-0 -left-full peer-checked:left-0 duration-300">
+            <li class="w-full"><a class="py-3 px-6 text-sm font-semibold tracking-widest uppercase whitespace-nowrap hover:bg-slate-800/60 hover:text-cyan-300 w-full sm:w-auto block duration-200"
+                    href="#Home">home</a></li>
+            <li class="w-full"><a class="py-3 px-6 text-sm font-semibold tracking-widest uppercase whitespace-nowrap hover:bg-slate-800/60 hover:text-cyan-300 w-full sm:w-auto block duration-200"
+                    href="#services">services</a></li>
+            <li class="w-full"><a class="py-3 px-6 text-sm font-semibold tracking-widest uppercase whitespace-nowrap hover:bg-slate-800/60 hover:text-cyan-300 w-full sm:w-auto block duration-200"
+                    href="#works">myWorks</a></li>
+            <li class="w-full"><a class="py-3 px-6 text-sm font-semibold tracking-widest uppercase whitespace-nowrap hover:bg-slate-800/60 hover:text-cyan-300 w-full sm:w-auto block duration-200"
+                    href="#contact-me">contact me</a></li>
+        </ul>
+    </nav>
+
+    <main id="Home"
+        class="h-screen w-full lg:bg-[linear-gradient(to_bottom,rgba(15,23,42,0.4),rgba(2,6,23,0.75)),url('BG-Img.jpeg')] bg-[linear-gradient(to_bottom,rgba(15,23,42,0.4),rgba(2,6,23,0.75)),url('My_photo_background.jpg')] bg-cover bg-center text-5xl text-slate-100 z-0">
+        <div
+            class="main-container p-4 w-full h-full flex flex-col justify-center items-center text-3xl sm:text-6xl bg-linear-to-b to-slate-950/20">
+            <div class="flex flex-col justify-center items-center">
+                <p class="font-light tracking-widest text-slate-300 text-xl sm:text-3xl mb-2 uppercase">Hi there,</p>
+                <div class="text-container flex justify-center items-baseline gap-3">
+                    <p class="font-black tracking-tight">I'm </p>
+                    <div class="h-10 sm:h-16 list-container overflow-hidden">
+                        <ul
+                            class="relative animate-move-steps text-shadow-2xs sm:animate-movelarger-steps text-cyan-400 font-black tracking-tight">
+                            <li class="h-10 sm:h-16 leading-10 sm:leading-none text-white"> Mohamed Ebrahim</li>
+                            <li class="h-10 sm:h-16 leading-10 sm:leading-none text-cyan-400 text-shadow-2xl"> A Frontend Developer</li>
+                            <li class="h-10 sm:h-16 leading-10 sm:leading-none text-white"> Mohamed Ebrahim</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="btn mt-24 flex justify-center gap-3 sm:gap-6 text-sm sm:text-lg font-bold uppercase tracking-wider">
+                <div class="view-my-works bg-cyan-500 text-slate-950 rounded-2xl capitalize flex justify-center hover:bg-cyan-300 shadow-xl shadow-cyan-500/25 hover:shadow-cyan-400/40 duration-200">
+                    <a href="#works" class="px-6 sm:px-10 py-3.5 sm:py-4 whitespace-nowrap">my works</a>
+                </div>
+                <div
+                    class="download-cv bg-transparent text-cyan-400 border-2 border-cyan-500/50 rounded-2xl flex justify-center hover:bg-cyan-500/10 hover:border-cyan-400 shadow-lg shadow-cyan-500/5 hover:shadow-cyan-500/15 duration-200">
+                    <a href="https://docs.google.com/document/d/1_UmxeO0w70w51blVEIgFyqJ1IeqNtxM7/edit?usp=sharing&ouid=106438734391823587818&rtpof=true&sd=true"
+                        target="_blank" download=" Mohamed_Ebrahim.pdf" class="download-btn px-6 sm:px-10 py-3.5 sm:py-4 whitespace-nowrap">show CV</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="#about" class="about w-full min-h-screen lg:h-screen py-20 px-6 gap-6 bg-slate-950 text-slate-100 border-t border-slate-800/40">
+        <div class="about-container w-full h-full lg:flex lg:flex-col lg:items-center lg:justify-around md:gap-8">
+            <div class="about-content flex flex-col lg:flex-row lg:gap-12 items-center justify-between max-w-6xl mx-auto">
+                <div
+                    class="img-container w-7/8 aspect-square sm:w-80 flex justify-center items-center rounded-full overflow-hidden shadow-2xl shadow-cyan-500/15 hover:shadow-cyan-500/30 border-4 border-slate-800 hover:border-cyan-400/70 contrast-125 hover:grayscale-0 transition-all duration-500">
+                    <img src="images/MyImage.png" class="w-full h-full object-cover" alt="Mohamed Ebrahim Image">
+                </div>
+
+                <div class="text-container p-4 lg:p-0 flex-1">
+                    <p class="text-sm sm:text-base text-slate-500 font-medium tracking-widest uppercase">
+                        Hi, I'm Mohamed Ebrahim,
+                    </p>
+                    <p class="text-3xl sm:text-5xl font-black text-cyan-400 tracking-tight mt-1 leading-tight">
+                        A Front-End Developer
+                    </p>
+                    <br>
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed font-light">
+                        passionate about turning Figma designs into <span class="font-semibold text-cyan-300 border-b-2 border-cyan-500/40 pb-0.5">responsive, user-friendly</span> websites
+                    </p>
+                    <br>
+                    <p class="text-xs uppercase tracking-widest text-slate-600 font-bold">
+                        with strong skills in
+                    </p>
+                    <p class="text-2xl sm:text-3xl font-black text-white tracking-tight mt-1"> HTML, CSS, Tailwind, JavaScript and React.
+                    </p>
+                    <br>
+                    <p class="text-slate-400 sm:text-lg leading-relaxed font-light">
+                        My focus is on writing <span class="font-semibold text-slate-200">clean code</span>, creating <span
+                            class="font-semibold text-slate-200">smooth</span> <span class="font-semibold text-slate-200">user
+                            experiences</span> and continuously
+                        improving my skills to deliver <span class="font-semibold text-cyan-300">modern</span> and <span
+                            class="font-semibold text-cyan-300">effective</span> web solutions.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="touch w-full sm:w-1/2 flex justify-between items-center lg:justify-between max-w-6xl mx-auto border-t border-slate-800/60 pt-8 mt-6">
+                <div
+                    class="get-in-touch px-6 py-3.5 text-sm sm:text-base bg-cyan-500 flex items-center justify-center text-slate-950 font-black rounded-2xl uppercase tracking-widest shadow-lg shadow-cyan-500/20 hover:bg-cyan-400 hover:shadow-cyan-400/30 duration-200">
+                    let's get in touch
+                </div>
+                <div class="contacts">
+                    <ul class="text-4xl flex items-center gap-4 sm:gap-6">
+                        <li class="hover:scale-105 filter hover:brightness-110 duration-300 transition-all">
+                            <a href="mailto:jshdheh33i38@gmail.com">
+                                <img class="w-10 sm:w-12" src="images/google_mail_gmail_logo_icon_159346 (1).png" alt="Gmail">
+                            </a>
+                        </li>
+                        <li class="hover:scale-105 filter hover:brightness-110 duration-300 transition-all">
+                            <a href="https://wa.me/201286062968" target="_blank" rel="noopener noreferrer">
+                                <img class="w-8 sm:w-10" src="images/Whatsapp_icon-icons.com_66931.png" alt="WhatsApp">
+                            </a>
+                        </li>
+                        <li class="hover:scale-105 filter hover:brightness-110 duration-300 transition-all">
+                            <a href="https://www.linkedin.com/in/mohammed-ebrahim-b06016366" target="_blank"
+                                rel="noopener noreferrer">
+                                <img class="w-7 sm:w-9" src="images/linkedin_icon-icons.com_53609.png" alt="LinkedIn">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services h-auto w-full md:screen md:overflow-hidden bg-slate-900/80 py-12 border-t border-slate-800/40 border-b border-slate-800/40">
+        <div class="service-content h-full w-full px-6 py-6 md:flex md:items-center max-w-6xl mx-auto">
+            <div class="card-container w-full h-full md:w-max flex flex-col md:flex-row md:animate-scroll-steps gap-6 text-white">
+                
+                <div class="card w-full md:w-64 lg:w-80 flex flex-col gap-2 justify-center items-center rounded-3xl overflow-hidden bg-slate-950 border border-slate-800/80 hover:border-cyan-400/50 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/10 duration-200">
+                    <div class="img-container w-full overflow-hidden">
+                        <img class="block w-full filter brightness-75 hover:brightness-100 duration-300" src="images/Frontend-Development-Services-714x430.webp" alt="">
+                    </div>
+                    <div class="text-container bg-slate-950 text-center p-6">
+                        <p class="text-slate-500 text-sm leading-relaxed font-light">
+                            <span class="font-bold block text-base text-cyan-400 mb-2 tracking-widest uppercase">Front-End Development</span>Modern interfaces with
+                            <span class="font-medium text-slate-300"> HTML, CSS, JS and React.</span> — optimized for performance
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card w-full md:w-64 lg:w-80 flex flex-col gap-2 justify-center items-center rounded-3xl overflow-hidden bg-slate-950 border border-slate-800/80 hover:border-cyan-400/50 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/10 duration-200">
+                    <div class="img-container w-full overflow-hidden">
+                        <img class="block w-full filter brightness-75 hover:brightness-100 duration-300" src="images/responsive_web_design.webp" alt="">
+                    </div>
+                    <div class="text-container bg-slate-950 text-center p-6">
+                        <p class="text-slate-500 text-sm leading-relaxed font-light">
+                            <span class="font-bold block text-base text-cyan-400 mb-2 tracking-widest uppercase">Responsive Web Design</span>Build clean,
+                            <span class="font-medium text-slate-300">mobile-first</span> layouts that adapt to
+                            <span class="font-medium text-slate-300">any screen size</span>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card w-full md:w-64 lg:w-80 flex flex-col gap-2 justify-center items-center rounded-3xl overflow-hidden bg-slate-950 border border-slate-800/80 hover:border-cyan-400/50 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/10 duration-200">
+                    <div class="img-container w-full overflow-hidden">
+                        <img class="block w-full filter brightness-75 hover:brightness-100 duration-300" src="images/Tailwind.jpeg" alt="">
+                    </div>
+                    <div class="text-container bg-slate-950 text-center p-6">
+                        <p class="text-slate-500 text-sm leading-relaxed font-light">
+                            <span class="font-bold block text-base text-cyan-400 mb-2 tracking-widest uppercase">TailwindCSS</span>
+                            Building responsive, modern, and professional designs using and Tailwind.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card w-full md:w-64 lg:w-80 flex flex-col gap-2 justify-center items-center rounded-3xl overflow-hidden bg-slate-950 border border-slate-800/80 hover:border-cyan-400/50 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/10 duration-200">
+                    <div class="img-container w-full overflow-hidden">
+                        <img class="block w-full filter brightness-75 hover:brightness-100 duration-300" src="images/Figma-to-code.png" alt="">
+                    </div>
+                    <div class="text-container bg-slate-950 text-center p-6">
+                        <p class="text-slate-500 text-sm leading-relaxed font-light">
+                            <span class="font-bold block text-base text-cyan-400 mb-2 tracking-widest uppercase">Figma to Code</span>
+                            Pixel-perfect conversion from designs to production-ready code.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card hidden w-full md:w-64 lg:w-80 md:flex md:flex-col md:gap-2 md:justify-center md:items-center md:rounded-2xl md:overflow-hidden bg-slate-950 border border-slate-850 md:hover:border-cyan-500/40 md:shadow-md md:hover:shadow-xl md:hover:shadow-cyan-500/5 duration-300">
+                    <div class="img-container w-full"><img class="block w-full" src="images/Frontend-Development-Services-714x430.webp" alt=""></div>
+                    <div class="text-container bg-slate-950 text-center p-5"><p class="text-slate-400 text-sm font-light"><span class="font-bold block text-base text-cyan-400 mb-1.5">Front-End Development</span>Modern interfaces...</p></div>
+                </div>
+                <div class="card hidden w-full md:w-64 lg:w-80 md:flex md:flex-col md:gap-2 md:justify-center md:items-center md:rounded-2xl md:overflow-hidden bg-slate-950 border border-slate-850 md:hover:border-cyan-500/40 md:shadow-md md:hover:shadow-xl md:hover:shadow-cyan-500/5 duration-300">
+                    <div class="img-container w-full"><img class="block w-full" src="images/responsive_web_design.webp" alt=""></div>
+                    <div class="text-container bg-slate-950 text-center p-5"><p class="text-slate-400 text-sm font-light"><span class="font-bold block text-base text-cyan-400 mb-1.5">Responsive Web Design</span>Build clean...</p></div>
+                </div>
+                <div class="card hidden w-full md:w-64 lg:w-80 md:flex md:flex-col md:gap-2 md:justify-center md:items-center md:rounded-2xl md:overflow-hidden bg-slate-950 border border-slate-850 md:hover:border-cyan-500/40 md:shadow-md md:hover:shadow-xl md:hover:shadow-cyan-500/5 duration-300">
+                    <div class="img-container w-full"><img class="block w-full" src="images/Tailwind.jpeg" alt=""></div>
+                    <div class="text-container bg-slate-950 text-center p-5"><p class="text-slate-400 text-sm font-light"><span class="font-bold block text-base text-cyan-400 mb-1.5">TailwindCSS</span>Building responsive...</p></div>
+                </div>
+                <div class="card hidden w-full md:w-64 lg:w-80 md:flex md:flex-col md:gap-2 md:justify-center md:items-center md:rounded-2xl md:overflow-hidden bg-slate-950 border border-slate-850 md:hover:border-cyan-500/40 md:shadow-md md:hover:shadow-xl md:hover:shadow-cyan-500/5 duration-300">
+                    <div class="img-container w-full"><img class="block w-full" src="images/Figma-to-code.png" alt=""></div>
+                    <div class="text-container bg-slate-950 text-center p-5"><p class="text-slate-400 text-sm font-light"><span class="font-bold block text-base text-cyan-400 mb-1.5">Figma to Code</span>Pixel-perfect...</p></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="w-full bg-slate-950 text-slate-100 py-20">
+        <div class="works-container w-full flex flex-col justify-center items-center gap-8 px-6 max-w-6xl mx-auto">
+            <div class="heading-container w-fit text-center px-6 py-2.5 text-2xl lg:text-3xl text-cyan-400 font-black tracking-widest rounded-2xl border border-cyan-500/25 bg-cyan-500/5 shadow-md shadow-cyan-500/5">
+                <h1>Work</h1>
+            </div>
+            <div class="card-container w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="card w-full h-full flex flex-col items-center gap-4 bg-slate-900/60 p-6 rounded-3xl border border-slate-800/60 hover:border-cyan-500/30 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/8 duration-200">
+                    <div class="work-title text-lg font-bold tracking-tight text-white">
+                        <h2>Botol-Landing Page</h2>
+                    </div>
+                    <div class="img-container w-full aspect-video bg-[url('images/Botol.png')] bg-cover bg-center rounded-2xl border border-slate-800 overflow-hidden">
+                        <a class="w-full h-full block hover:bg-slate-950/20 filter hover:backdrop-brightness-110 duration-200" href="https://mohamedebrahem99999.github.io/Botol/"
+                            target="_blank"></a>
+                    </div>
+                    <div class="links text-sm font-semibold tracking-wider w-full border-t border-slate-800/50 pt-4">
+                        <ul class="flex justify-around gap-4">
+                            <li>
+                                <a href="https://mohamedebrahem99999.github.io/Botol/" target="_blank" class="text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Live Demo
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/Mohamedebrahem99999/Botol" target="_blank" class="text-slate-500 hover:text-slate-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-brands fa-github"></i> Project Repo
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card w-full h-full flex flex-col items-center gap-4 bg-slate-900/60 p-6 rounded-3xl border border-slate-800/60 hover:border-cyan-500/30 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/8 duration-200">
+                    <div class="work-title text-lg font-bold tracking-tight text-white">
+                        <h2>IT Company Page</h2>
+                    </div>
+                    <div class="img-container w-full aspect-video bg-[url('images/IT-Company.png')] bg-cover bg-center rounded-2xl border border-slate-800 overflow-hidden">
+                        <a class="w-full h-full block hover:bg-slate-950/20 filter hover:backdrop-brightness-110 duration-200"
+                            href="https://mohamedebrahem99999.github.io/IT-Company--Software-Company-Business-Website/"
+                            target="_blank"></a>
+                    </div>
+                    <div class="links text-sm font-semibold tracking-wider w-full border-t border-slate-800/50 pt-4">
+                        <ul class="flex justify-around gap-4">
+                            <li>
+                                <a href="https://mohamedebrahem99999.github.io/IT-Company--Software-Company-Business-Website/"
+                                    target="_blank" class="text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Live Demo
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/Mohamedebrahem99999/IT-Company--Software-Company-Business-Website"
+                                    target="_blank" class="text-slate-500 hover:text-slate-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-brands fa-github"></i> Project Repo
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card w-full h-full flex flex-col items-center gap-4 bg-slate-900/60 p-6 rounded-3xl border border-slate-800/60 hover:border-cyan-500/30 shadow-lg hover:shadow-2xl hover:shadow-cyan-500/8 duration-200">
+                    <div class="work-title text-lg font-bold tracking-tight text-white">
+                        <h2>Password Generator</h2>
+                    </div>
+                    <div class="img-container w-full aspect-video bg-[url('images/Password-Generator.png')] bg-cover bg-center rounded-2xl border border-slate-800 overflow-hidden">
+                        <a class="w-full h-full block hover:bg-slate-950/20 filter hover:backdrop-brightness-110 duration-200" href="https://github.com/Mohamedebrahem99999/password-generator-page"
+                            target="_blank"></a>
+                    </div>
+                    <div class="links text-sm font-semibold tracking-wider w-full border-t border-slate-800/50 pt-4">
+                        <ul class="flex justify-around gap-4">
+                            <li>
+                                <a href="https://mohamedebrahem99999.github.io/password-generator-page/"
+                                    target="_blank" class="text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i> Live Demo
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/Mohamedebrahem99999/password-generator-page"
+                                    target="_blank" class="text-slate-500 hover:text-slate-200 flex items-center gap-1.5 duration-200">
+                                    <i class="fa-brands fa-github"></i> Project Repo
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-me" class="contact-me w-full bg-linear-to-b from-slate-950 to-slate-900 py-24 px-6 text-slate-100 border-t border-slate-800/40">
+        <div class="contact-content w-full h-full max-w-xl mx-auto flex flex-col items-center gap-10">
+            <div class="title-container w-full text-center font-black text-4xl sm:text-5xl tracking-tight text-white">
+                <h1>contact me</h1>
+            </div>
+            <div class="form-container w-full flex flex-col justify-center items-center">
+                <form action="" class="w-full flex flex-col gap-4 justify-center items-center">
+                    <input
+                        class="w-full h-12 px-5 py-3 border bg-slate-900/60 border-slate-800/60 text-slate-200 rounded-2xl focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200 placeholder-slate-600 text-sm font-medium tracking-wide shadow-sm"
+                        type="text" name="name" placeholder="Name">
+                    <input
+                        class="w-full h-12 px-5 py-3 border bg-slate-900/60 border-slate-800/60 text-slate-200 rounded-2xl focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200 placeholder-slate-600 text-sm font-medium tracking-wide shadow-sm"
+                        type="text" name="email" placeholder="your email">
+                    <textarea
+                        class="w-full px-5 py-4 border bg-slate-900/60 border-slate-800/60 text-slate-200 rounded-2xl focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200 placeholder-slate-600 text-sm font-medium tracking-wide resize-y min-h-36 shadow-sm"
+                        name="message" placeholder="your message"></textarea>
+                    
+                    <input
+                        class="w-full h-12 border-0 bg-cyan-500 text-slate-950 font-black uppercase tracking-widest rounded-2xl focus:outline-none hover:cursor-pointer hover:bg-cyan-400 shadow-xl shadow-cyan-500/15 hover:shadow-cyan-400/25 transition-all duration-200 text-sm"
+                        type="submit" value="send message">
+                    
+                    <input type="reset" value="reset form data"
+                        class="px-4 py-2 text-xs font-semibold tracking-widest uppercase text-slate-600 bg-transparent cursor-pointer hover:text-slate-300 transition-colors duration-200">
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="w-full bg-slate-950 py-10 border-t border-slate-800/50">
+        <div class="contacts-container w-full flex justify-center items-center">
+            <ul class="contacts flex gap-8 text-xl text-slate-600">
+                <li class="hover:text-cyan-400 duration-200 transition-colors"><a href="https://www.linkedin.com/in/mohammed-ebrahim-b06016366" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li class="hover:text-cyan-400 duration-200 transition-colors"><a href="mailto:jshdheh33i38@gmail.com"><i class="fa-regular fa-envelope-open"></i></a></li>
+                <li class="hover:text-cyan-400 duration-200 transition-colors"><a href="https://wa.me/201286062968" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a></li>
+                <li class="hover:text-cyan-400 duration-200 transition-colors"><a href="https://github.com/Mohamedebrahem99999" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const scriptUrl = 'https://script.google.com/macros/s/AKfycbzrTYj6kUFd2WEbnRXMVQoeuAKrJLKiRpImV5la8_HSzcBM9SD-9U1zUUjQDBLcPxJ_/exec';
+            const form = document.querySelector('form');
+            const nameInput = document.querySelector('input[name="name"]');
+            const emailInput = document.querySelector('input[name="email"]');
+            const messageInput = document.querySelector('textarea[name="message"]');
+            const submitBtn = document.querySelector('input[type="submit"]');
+
+            if (form) {
+                form.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.value = 'Sending...';
+                        submitBtn.style.opacity = '0.5';
+                    }
+                    const formData = {
+                        name: nameInput ? nameInput.value.trim() : 'No Name',
+                        email: emailInput ? emailInput.value.trim() : 'No Email',
+                        message: messageInput ? messageInput.value.trim() : ''
+                    };
+                    try {
+                        const response = await fetch(scriptUrl, {
+                            method: 'POST',
+                            mode: 'cors',
+                            headers: {
+                                'Content-Type': 'text/plain',
+                            },
+                            body: JSON.stringify(formData),
+                        });
+                        const result = await response.json();
+                        if (result.status === 'success') {
+                            alert('تم إرسال رسالتك بنجاح وحفظها بالجدول! 🎉');
+                            if (nameInput) nameInput.value = '';
+                            if (emailInput) emailInput.value = '';
+                            if (messageInput) messageInput.value = '';
+                        } else {
+                            alert('حدث خطأ أثناء حفظ البيانات: ' + result.message);
+                        }
+                    } catch (error) {
+                        console.error('Error!', error.message);
+                        alert('فشل الاتصال، تأكد من إعدادات النشر في جوجل.');
+                    } finally {
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                            submitBtn.value = 'send message';
+                            submitBtn.style.opacity = '1';
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

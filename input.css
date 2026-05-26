@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  @keyframes move {
+    0% {
+      bottom: 0;
+    }
+
+    100% {
+      bottom: 80px;
+    }
+  }
+  --animate-move-steps: move 6s steps(2) infinite;
+
+  @keyframes movelarger {
+    0% {
+      bottom: 0;
+    }
+
+    100% {
+      bottom: 120px;
+    }
+  }
+  --animate-movelarger-steps: movelarger 6s steps(2) infinite;
+
+
+  @keyframes scrollProducts {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+--animate-scroll-steps: scrollProducts 16s linear infinite;
+}
+  /* @theme { */
+  /* @keyframes slider {
+    0% {
+      right: -10px;
+      opacity: 1;
+    }
+    95% {
+      right: 1600px;
+      opacity: 1;
+    }
+    95.01% {
+      right: -100px;
+      opacity: 1;
+    }
+    100% {
+      right: -100px;
+      opacity: 1;
+    }
+  }
+  --animate-slider-steps: slider 5s ease-in-out infinite;
+} */
+
+.about .get-in-touch {
+  clip-path: shape(
+    from 0% 0%,
+    line to 100% 0%,
+    line to 90% 50%,
+    line to 100% 100%,
+    line to 0% 100%,
+    close
+  );
+}
