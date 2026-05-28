@@ -35,27 +35,6 @@
 }
 --animate-scroll-steps: scrollProducts 16s linear infinite;
 }
-  /* @theme { */
-  /* @keyframes slider {
-    0% {
-      right: -10px;
-      opacity: 1;
-    }
-    95% {
-      right: 1600px;
-      opacity: 1;
-    }
-    95.01% {
-      right: -100px;
-      opacity: 1;
-    }
-    100% {
-      right: -100px;
-      opacity: 1;
-    }
-  }
-  --animate-slider-steps: slider 5s ease-in-out infinite;
-} */
 
 .about .get-in-touch {
   clip-path: shape(
